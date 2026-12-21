@@ -1,4 +1,42 @@
 {
-  "clusters": [],
+  "clusters": [
+    {
+      "major_version": 26,
+      "name": "26.x",
+      "long_description": "The current generation of Minecraft.",
+      "entries": [
+        {
+          "minor_version": 4,
+          "patch_version": 1,
+          "loader": "vanilla",
+          "name": "26.4.1"
+        }
+      ]
+    },
+    {
+      "major_version": 21,
+      "name": "1.21",
+      "long_description": "The last of the classic 1.x generations.",
+      "entries": [
+        {
+          "minor_version": 11,
+          "loader": "vanilla",
+          "name": "1.21.11"
+        }
+      ]
+    },
+    {
+      "major_version": 8,
+      "name": "1.8",
+      "long_description": "The classic PvP generation.",
+      "entries": [
+        {
+          "minor_version": 9,
+          "loader": "vanilla",
+          "name": "1.8.9"
+        }
+      ]
+    }
+  ],
   "migrations": []
 }
