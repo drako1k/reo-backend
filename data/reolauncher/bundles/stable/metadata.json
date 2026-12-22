@@ -1,6 +1,13 @@
 {
   "versions": {
+    "1.21.1": {
+      "fabric": [
+        {
+          "path": "/reolauncher/bundles/stable/core-1.21.1.reomrpack",
+          "sha1": "b3db86e9b530b0905fd9ae9395120f4fb194d8cd"
+        }
+      ]
+    }
   },
-  "modrinthVersions": {
-  }
+  "modrinthVersions": {}
 }
