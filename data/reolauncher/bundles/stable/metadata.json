@@ -4,19 +4,19 @@
    "fabric": [
     {
      "path": "/reolauncher/bundles/stable/hud-1.21.1-fabric.reomrpack",
-     "sha1": "7fa4ae6dc03bbe852780322c2fd1e1f7a05df0e1"
+     "sha1": "b387885ccf75d3fc4e7a65030ac6888e935a6a3a"
     },
     {
      "path": "/reolauncher/bundles/stable/performance-1.21.1-fabric.reomrpack",
-     "sha1": "2453aeea4558c1c7736813c2ce68889e2d301590"
+     "sha1": "637a85cc611a9b8c6a5c626b5278486845508e0d"
     },
     {
      "path": "/reolauncher/bundles/stable/qol-1.21.1-fabric.reomrpack",
-     "sha1": "848816632f35aa1d7f2d3fdd6e60dd0bea8e2752"
+     "sha1": "23f77e5e9210e6479c1fa4fc596cfd6d1f4b808f"
     },
     {
      "path": "/reolauncher/bundles/stable/utility-1.21.1-fabric.reomrpack",
-     "sha1": "db6df0c6081fc240981f4b4deae06dc4a61d9bcd"
+     "sha1": "4e219c4e4c2e7b345d6249d8aefe6f82764f6621"
     }
    ]
   },
@@ -24,19 +24,19 @@
    "fabric": [
     {
      "path": "/reolauncher/bundles/stable/hud-1.21.11-fabric.reomrpack",
-     "sha1": "774054d310a9191aabce485a4c4d5e40c981d9c9"
+     "sha1": "a28bb13f3aff13b9084132e0c7ca99883d416f4d"
     },
     {
      "path": "/reolauncher/bundles/stable/performance-1.21.11-fabric.reomrpack",
-     "sha1": "75611d251887c849658403c95862e82127a0f9ad"
+     "sha1": "ae28edda7a5c721a7b2605fc4055b477e3a33a87"
     },
     {
      "path": "/reolauncher/bundles/stable/qol-1.21.11-fabric.reomrpack",
-     "sha1": "cb3aaa39bfac0342413a76595ff026f4e66f5de6"
+     "sha1": "c3cce4ab123d70c5b42b10da5aed034cae102abd"
     },
     {
      "path": "/reolauncher/bundles/stable/utility-1.21.11-fabric.reomrpack",
-     "sha1": "0355b62fad4fdd4042668b12a36d1b8a109d90e0"
+     "sha1": "94862c3003b9cf9f4a888905541433a0b12daf49"
     }
    ]
   },
@@ -44,19 +44,19 @@
    "ornithe": [
     {
      "path": "/reolauncher/bundles/stable/hud-1.8.9-ornithe.reomrpack",
-     "sha1": "bb7586e23fe2ed7b1713f1647ff79adc46547302"
+     "sha1": "569da3eaf4c580cfbe40fe08b17899e912a122c9"
     },
     {
      "path": "/reolauncher/bundles/stable/performance-1.8.9-ornithe.reomrpack",
-     "sha1": "18c118e806d2dff59515df859d1ffd2a4e7981ee"
+     "sha1": "99eec344eec57d371ddbc3d9f63424a2bb039abf"
     },
     {
      "path": "/reolauncher/bundles/stable/qol-1.8.9-ornithe.reomrpack",
-     "sha1": "533fc8ed2b72ded52da2ee55bbc09e0fc55384ce"
+     "sha1": "9557db16dbd74ccc8c626288a2dc06d8fcefaf54"
     },
     {
      "path": "/reolauncher/bundles/stable/utility-1.8.9-ornithe.reomrpack",
-     "sha1": "3b09f6e80bac19548818991d29c0e4fbcf67c7cb"
+     "sha1": "41245e1262caab054dbf1d7dc5528e61d928a1f5"
     }
    ]
   },
@@ -64,19 +64,19 @@
    "fabric": [
     {
      "path": "/reolauncher/bundles/stable/hud-26.1.2-fabric.reomrpack",
-     "sha1": "ba09c1194b8629559933449c6e16a81fc5308a29"
+     "sha1": "bbe591bfa0e2b5c6a28413a044ed5a092cd3ff9b"
     },
     {
      "path": "/reolauncher/bundles/stable/performance-26.1.2-fabric.reomrpack",
-     "sha1": "60901e9b4db75efa0083c3191542efdf1a1d41e0"
+     "sha1": "4ee79caedb651c7d32d65e162291c5c746af6860"
     },
     {
      "path": "/reolauncher/bundles/stable/qol-26.1.2-fabric.reomrpack",
-     "sha1": "7055f687b004293fd22f5b298a54f005d5662352"
+     "sha1": "8c7729dcd25dc85d3efdba308622f7cac51e4f85"
     },
     {
      "path": "/reolauncher/bundles/stable/utility-26.1.2-fabric.reomrpack",
-     "sha1": "4d88f96b1866133f1f62e3c93ace433c1539f993"
+     "sha1": "983affabeea5047071c57b61d455cb90b1d3591c"
     }
    ]
   },
@@ -84,23 +84,23 @@
    "fabric": [
     {
      "path": "/reolauncher/bundles/stable/hud-26.2-fabric.reomrpack",
-     "sha1": "d1365e950cf5475f8142499f9cf9f8573b3e7a7a"
+     "sha1": "fd0424cbb55b87eafb49120d0ce7fccfea829d05"
     },
     {
      "path": "/reolauncher/bundles/stable/performance-26.2-fabric.reomrpack",
-     "sha1": "3bcaa1b9418c63bd4c37c486456140fe6f045b50"
+     "sha1": "e91599bbd0fe498059069919bd527329769fa9e7"
     },
     {
      "path": "/reolauncher/bundles/stable/qol-26.2-fabric.reomrpack",
-     "sha1": "e14a9968cfb7666a409098c62071ba5122b7a587"
+     "sha1": "ffe1557812d7bc6ea7d7cdecd8592e83390126ef"
     },
     {
      "path": "/reolauncher/bundles/stable/skyblock-26.2-fabric.reomrpack",
-     "sha1": "e467aa3083a295abf8e479a348ed6600c99505a3"
+     "sha1": "3981e984715935e8826cf604b2062c7c3421b550"
     },
     {
      "path": "/reolauncher/bundles/stable/utility-26.2-fabric.reomrpack",
-     "sha1": "e493c1d45a423255db63751955ae891738664087"
+     "sha1": "1804e3efeeaddc85abda96a84aa4b47491f61ac8"
     }
    ]
   },
@@ -108,23 +108,23 @@
    "fabric": [
     {
      "path": "/reolauncher/bundles/stable/hud-26.3-fabric.reomrpack",
-     "sha1": "f506108ad71b05af67b0f7c33c19a84e003c6c3f"
+     "sha1": "33b180706be80645fee60af47dacc98191a6b215"
     },
     {
      "path": "/reolauncher/bundles/stable/performance-26.3-fabric.reomrpack",
-     "sha1": "f523bceb39df0915e7754cc3da65867a4713aa04"
+     "sha1": "3d2d464a05e921136ae7ad3cd5a10e5b852c520c"
     },
     {
      "path": "/reolauncher/bundles/stable/qol-26.3-fabric.reomrpack",
-     "sha1": "614f8a8f06342bcba5c249dd350e5d40eaa489fd"
+     "sha1": "0563ee39ba0f38d5d5b34492b6ab2b8bbcad8559"
     },
     {
      "path": "/reolauncher/bundles/stable/skyblock-26.3-fabric.reomrpack",
-     "sha1": "d9698a9ca90f5ebdaa6ee8c9a95195ff594469bb"
+     "sha1": "c4078ffb7f83d09c0657a8b908ed275346f76af7"
     },
     {
      "path": "/reolauncher/bundles/stable/utility-26.3-fabric.reomrpack",
-     "sha1": "132bbaab6e6853c87e7dc6fe7e3787398539afa1"
+     "sha1": "ab52e2d581c634d28ce1d7691cc95845f5eb8633"
     }
    ]
   },
@@ -132,19 +132,19 @@
    "fabric": [
     {
      "path": "/reolauncher/bundles/stable/hud-26.4.1-fabric.reomrpack",
-     "sha1": "9de52b4c7420b74139bbd04b6bce9dc72091facc"
+     "sha1": "da13a4df832d808358ec71de5112923554223041"
     },
     {
      "path": "/reolauncher/bundles/stable/performance-26.4.1-fabric.reomrpack",
-     "sha1": "f7b7ea23aca80e2d1607e37f109ada3a2134d767"
+     "sha1": "0da5c9b7865f7ac362e520dc2640428c12bdf1cf"
     },
     {
      "path": "/reolauncher/bundles/stable/qol-26.4.1-fabric.reomrpack",
-     "sha1": "2472debe8559936a112ac3be443080833617499f"
+     "sha1": "1cb01614508d667d871c0ba95b44fa2621a5019e"
     },
     {
      "path": "/reolauncher/bundles/stable/utility-26.4.1-fabric.reomrpack",
-     "sha1": "b418bf80110ea152551f15ad52791c0114667f3a"
+     "sha1": "b9de56c56cb634b1617fe17566f2573a1ae5edb8"
     }
    ]
   }
