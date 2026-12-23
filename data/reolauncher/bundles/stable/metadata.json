@@ -132,19 +132,19 @@
    "fabric": [
     {
      "path": "/reolauncher/bundles/stable/hud-26.4.1-fabric.reomrpack",
-     "sha1": "ceeb2b46266524276dbddc81e809b6842ecab704"
+     "sha1": "006c91aa724e10e70e86db5069f651f0d8e5b89c"
     },
     {
      "path": "/reolauncher/bundles/stable/performance-26.4.1-fabric.reomrpack",
-     "sha1": "a3ba9bc9b45244236b03a7a0461bb85a2f2224d1"
+     "sha1": "67dfc4d640d2a8ddb5974a9ddc26d362732778c1"
     },
     {
      "path": "/reolauncher/bundles/stable/qol-26.4.1-fabric.reomrpack",
-     "sha1": "e4edf19de5416954781bb4a031635a989f674c44"
+     "sha1": "874d1a03121eeaa9f56575e594a92358507c6bcb"
     },
     {
      "path": "/reolauncher/bundles/stable/utility-26.4.1-fabric.reomrpack",
-     "sha1": "bcdc0e26e6ee3d8b043cc32b04895dded9e3eb86"
+     "sha1": "0b40a4c71eb4f49e75cf5f4aa841918bda53de4b"
     }
    ]
   }
