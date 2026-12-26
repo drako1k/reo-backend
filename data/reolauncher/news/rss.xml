@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>ReoClient News</title>
+  <link>https://drako1k.github.io/reo-backend/data/reolauncher/news/</link>
+  <description>News and announcements for ReoClient.</description>
+  <language>en-us</language>
+  <item>
+    <title>ReoClient news is live</title>
+    <link>https://drako1k.github.io/reo-backend/data/reolauncher/news/#welcome-reoclient-news</link>
+    <guid isPermaLink="false">welcome-reoclient-news</guid>
+    <pubDate>Sat, 26 Dec 2026 12:32:32 GMT</pubDate>
+    <description>Announcements published from the ReoMc Discord now appear here automatically while the game is running.</description>
+  </item>
+</channel>
+</rss>
