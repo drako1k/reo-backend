@@ -1,0 +1,32 @@
+{
+ "capes": [
+  {
+   "file": "capes/default.png",
+   "sha256": "205948f2b218cf953594ef8ebcc2266f98077dc2d565008796bf2c4c5ad24104",
+   "name": "Silver Peaks",
+   "description": "The ReoClient cape, free for everyone.",
+   "rank": "default"
+  },
+  {
+   "file": "capes/premium.png",
+   "sha256": "3cb3e6890212e30ccc9cd0794ae6476d62450f6bae84e45134c7354b5c438f07",
+   "name": "Aurora",
+   "description": "Cyan aurora over frozen peaks. Comes with Premium.",
+   "rank": "premium"
+  },
+  {
+   "file": "capes/premium-plus.png",
+   "sha256": "3fa0ec537248dd0932c4f9a6c275d587980e68e991c763fc592388bbee2d5f33",
+   "name": "Portal",
+   "description": "Floating islands around a blue portal. Comes with Premium+.",
+   "rank": "premiumplus"
+  },
+  {
+   "file": "capes/owner.png",
+   "sha256": "d64ce8b2d61c39cd5a532455a1edc6727e332c2ee4ddbdc72543f3aaa9bea885",
+   "name": "Moonlit Castle",
+   "description": "A crown over a moonlit castle. Owner only.",
+   "rank": "owner"
+  }
+ ]
+}
