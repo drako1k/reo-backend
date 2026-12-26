@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-26-test-e52ee2",
+   "title": "test",
+   "summary": "test",
+   "link": null,
+   "image": null,
+   "imageType": null,
+   "published": 1798293097737,
+   "author": "drakoisidk"
+  },
+  {
    "id": "welcome-reoclient-news",
    "title": "ReoClient news is live",
    "summary": "Announcements published from the ReoMc Discord now appear here automatically while the game is running.",
